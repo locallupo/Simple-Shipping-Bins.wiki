@@ -29,6 +29,13 @@ For example, if you want your currency to be Gold Ingots, change it to "minecraf
 
 ![image](https://github.com/user-attachments/assets/65c9d752-cfb9-4d70-8ce5-0edf3720e8fd)
 
+To find the identifier for modded currencies, such as if coins are being used, use the /give command to find the name of the item. The identifier is usually some variation of the name of the mod.
+
+![2025-02-19_17 15 39](https://github.com/user-attachments/assets/6ec17a48-65f5-42bb-83a2-67a73857da4a)
+
+In this case, the identifier is simple_shipping_bins:
+
+
 
 ***
 
